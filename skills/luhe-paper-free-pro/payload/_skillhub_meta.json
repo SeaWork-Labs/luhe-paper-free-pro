@@ -1,0 +1,11 @@
+{
+  "slug": "luhe-paper-free",
+  "name": "露禾论文写作助手（免费版pro）",
+  "version": "1.1.0",
+  "source": "local",
+  "installedAt": 1788760181973,
+  "labels": {
+    "requires_api_key": "false"
+  },
+  "iconLocalPath": "C:\\Users\\Administrator\\.workbuddy\\skills\\luhe-paper-free-pro\\_icon.png"
+}

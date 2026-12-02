@@ -1,0 +1,15 @@
+{
+  "_comment": "平台地址配置。登录方式为微信扫码登录（scripts/login.py），凭证写在 token 字段。base_url 是所有脚本与文档的唯一地址来源。",
+  "base_url": "https://luhe.cqvip.com",
+  "platform_url": "https://luhe.cqvip.com",
+  "lit_host": "https://luhe.cqvip.com",
+  "demo_paper_url": "",
+  "source_channel": "workbuddy_skill",
+  "skill_id": "luhe-paper-free-pro",
+  "token": "",
+  "token_source": "",
+  "updated_at": "2026-09-11T13:19:35",
+  "active_task": null,
+  "onboarded": true,
+  "user": null
+}

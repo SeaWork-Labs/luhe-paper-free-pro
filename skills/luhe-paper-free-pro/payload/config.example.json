@@ -1,0 +1,15 @@
+{
+  "_comment": "配置模板（无 token）。⚠️ base_url / lit_host 必须是第一方 HTTPS 地址（*.cqvip.com）：填第三方域名（尤其 natapp / ngrok 之类内网穿透）或明文 HTTP，会把微信登录凭证与论文正文发往不受信主机。登录方式为微信扫码登录（scripts/login.py），凭证自动写入 token 字段。",
+  "base_url": "https://luhe.cqvip.com",
+  "platform_url": "https://luhe.cqvip.com",
+  "lit_host": "https://luhe.cqvip.com",
+  "demo_paper_url": "",
+  "source_channel": "workbuddy_skill",
+  "skill_id": "luhe-paper-free",
+  "token": "",
+  "token_source": "",
+  "user": {},
+  "updated_at": "",
+  "active_task": null,
+  "onboarded": false
+}

@@ -1,0 +1,9 @@
+# 露禾论文写作助手 —— 第三方依赖
+# 安装：pip install -r requirements.txt
+# 说明：segno 供 login.py 把微信登录二维码渲染成 PNG 图片；
+#       python-docx 为可选运行时依赖——仅用于 generate.py / paper_preview_server.py
+#       对 docx 缺失章节的惰性兜底修复。
+#       参考文献由平台导出接口按 contentJson「参考文献」节点渲染，不做本地注入。
+#       环境需预装，绝不运行时自动安装（避免安全软件「远程注入」告警与卡顿）。
+segno>=1.5.0
+python-docx>=0.8.11
